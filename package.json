@@ -1,0 +1,9 @@
+{
+  "name": "one-in-a-hundred-billion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static browser card game (index.html + script.js + styles.css), no build step",
+  "scripts": {
+    "build": "echo 'Static site: nothing to build' && exit 0"
+  }
+}
